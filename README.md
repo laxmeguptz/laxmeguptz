@@ -5,11 +5,9 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=laxmeguptz" alt="laxmeguptz" /></a> </p>
 
-- 🌱 I’m currently learning **DSA**
-
 - 💬 Ask me about **java**
 
-- 📫 How to reach me **laxmigupta1296572@gmail.com**
+- 📫 How to reach me **laxmigupta129657@gmail.com**
 
 - ⚡ Fun fact **I am a chess player**
 

@@ -9,12 +9,11 @@
 
 - 📫 How to reach me **laxmigupta129657@gmail.com**
 
-- ⚡ Fun fact **I am a chess player**
+- ⚡ Fun fact **I like to play chess **
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/laxmeguptz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="laxmeguptz" height="30" width="40" /></a>
-<a href="https://instagram.com/laxmigupta.235" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="laxmigupta.235" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/laxmeguptz" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="laxmeguptz" height="30" width="40" /></a>
 </p>
 
